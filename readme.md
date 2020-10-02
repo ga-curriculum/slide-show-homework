@@ -2,9 +2,8 @@
 
 # JS DOM Slideshow
 
-For this assignment you'll be creating a Javascript painting app. When you're done
+This will get you to practice working with the DOM by having you build a simple slideshow. Open up `index.html` in Chrome and open up `script.js` in VS Code. Follow the prompts to complete the slideshow!
 
-Use the starter code and commit each step of the exercise.
 
 <br>
 
@@ -23,8 +22,4 @@ Use the starter code and commit each step of the exercise.
 3. Make a pull request to turn your work in.
 
 <br>
-
-# Requirements
-
-This will get you to practice working with the DOM by having you build a simple slideshow. Open up `index.html` in Chrome and open up `script.js` in VS Code. Follow the prompts to complete the slideshow!
 
