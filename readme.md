@@ -3,9 +3,9 @@
 # JS DOM Slideshow
 
 
-[Codepen Starter Code](https://codepen.io/marcwright/pen/YzpBpaq?editors=0010)
 
-This will get you to practice working with the DOM by having you build a simple slideshow. Open up `index.html` in Chrome and open up `script.js` in your IDE. Follow the prompts to complete the slideshow!
+
+This will get you to practice working with the DOM by having you build a simple slideshow. Open up `index.html` in Chrome and open up `script.js` in VS Code. Follow the prompts to complete the slideshow!
 
 
 <br>
@@ -23,8 +23,6 @@ This will get you to practice working with the DOM by having you build a simple 
 1. Fork and clone this repository.
 2. Fullfill the listed requirements.
 3. Make a pull request to turn your work in.
-
-**If you work in Codepen, [please submit an issue with your link here](https://git.generalassemb.ly/java-interapt/Slide-Show-Homework/issues/new)**
 
 <br>
 
